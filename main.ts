@@ -15,3 +15,4 @@ chmodSync("/output/entry.txt", 0o644);
 console.log(`Wrote ${LINE.length} chars to /output/entry.txt`);
 console.log(LINE);
 // Entry written: one sentence, UTF-8, inside the competition's 240-char gate.
+// Revision: header wording reviewed once more before submission; entry text unchanged.
